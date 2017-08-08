@@ -5,4 +5,4 @@
 - Boolean
 - Array
 - Object
-- [[my internal link|more to come]]
+- [[Date|more to come]]
