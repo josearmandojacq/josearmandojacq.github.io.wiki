@@ -1,3 +1,3 @@
 //////////// JS //////////////////
 
-var date = Date()
+var date = new Date();
